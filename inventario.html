@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Inventario</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<aside class="sidebar">
+
+<h2><i class="fa-solid fa-boxes-stacked"></i> Inventario</h2>
+
+<ul>
+
+<li><a href="index.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+
+<li><a href="inventario.html"><i class="fa-solid fa-box"></i> Inventario</a></li>
+
+<li><a href="entradas.html"><i class="fa-solid fa-arrow-down"></i> Entradas</a></li>
+
+<li><a href="salidas.html"><i class="fa-solid fa-arrow-up"></i> Salidas</a></li>
+
+<li><a href="reportes.html"><i class="fa-solid fa-chart-column"></i> Reportes</a></li>
+
+<li><a href="auditoria.html"><i class="fa-solid fa-clipboard-check"></i> Auditoría</a></li>
+
+</ul>
+
+</aside>
+
+<main class="contenido">
+
+<header class="topbar">
+
+<h1>Inventario General</h1>
+
+</header>
+
+<section class="busqueda">
+
+<input type="text" placeholder="Buscar producto...">
+
+<button>Buscar</button>
+
+</section>
+
+<section class="tabla">
+
+<div class="titulo">
+
+<h2>Productos Registrados</h2>
+
+<button>+ Nuevo Producto</button>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Código</th>
+
+<th>Producto</th>
+
+<th>Categoría</th>
+
+<th>Stock</th>
+
+<th>Precio</th>
+
+<th>Zona</th>
+
+<th>Estado</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>P001</td>
+
+<td>Motor Eléctrico</td>
+
+<td>Motor</td>
+
+<td>20</td>
+
+<td>$15,000</td>
+
+<td>A</td>
+
+<td>Disponible</td>
+
+</tr>
+
+<tr>
+
+<td>P002</td>
+
+<td>Filtro de Aire</td>
+
+<td>Filtros</td>
+
+<td>35</td>
+
+<td>$450</td>
+
+<td>B</td>
+
+<td>Disponible</td>
+
+</tr>
+
+<tr>
+
+<td>P003</td>
+
+<td>Batería 12V</td>
+
+<td>Eléctrico</td>
+
+<td>5</td>
+
+<td>$2,300</td>
+
+<td>C</td>
+
+<td>Stock Bajo</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+</main>
+<script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Auditoría</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<aside class="sidebar">
+
+<h2><i class="fa-solid fa-boxes-stacked"></i> Inventario</h2>
+
+<ul>
+
+<li><a href="index.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+
+<li><a href="inventario.html"><i class="fa-solid fa-box"></i> Inventario</a></li>
+
+<li><a href="entradas.html"><i class="fa-solid fa-arrow-down"></i> Entradas</a></li>
+
+<li><a href="salidas.html"><i class="fa-solid fa-arrow-up"></i> Salidas</a></li>
+
+<li><a href="reportes.html"><i class="fa-solid fa-chart-column"></i> Reportes</a></li>
+
+<li><a href="auditoria.html"><i class="fa-solid fa-clipboard-check"></i> Auditoría</a></li>
+
+</ul>
+
+</aside>
+
+<main class="contenido">
+
+<header class="topbar">
+
+<h1>Auditoría del Sistema</h1>
+
+<div class="usuario">
+
+<i class="fa-solid fa-user-shield"></i>
+
+Auditor
+
+</div>
+
+</header>
+
+<section class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<h3>Conformes</h3>
+
+<h2>18</h2>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-circle-xmark"></i>
+
+<h3>No Conformes</h3>
+
+<h2>3</h2>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+<h3>Observaciones</h3>
+
+<h2>6</h2>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-calendar-days"></i>
+
+<h3>Auditoría</h3>
+
+<h2>2026</h2>
+
+</div>
+
+</section>
+
+<section class="tabla">
+
+<div class="titulo">
+
+<h2>Lista de Verificación</h2>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Requisito</th>
+
+<th>Estado</th>
+
+<th>Observación</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>Clasificación ABC</td>
+
+<td>✔ Conforme</td>
+
+<td>Correcta</td>
+
+</tr>
+
+<tr>
+
+<td>Método PEPS</td>
+
+<td>✔ Conforme</td>
+
+<td>Aplicado correctamente</td>
+
+</tr>
+
+<tr>
+
+<td>Etiquetado</td>
+
+<td>✔ Conforme</td>
+
+<td>Sin observaciones</td>
+
+</tr>
+
+<tr>
+
+<td>Stock mínimo</td>
+
+<td>⚠ Observación</td>
+
+<td>3 productos debajo del mínimo</td>
+
+</tr>
+
+<tr>
+
+<td>Plan de compras</td>
+
+<td>❌ No Conforme</td>
+
+<td>Actualizar procedimiento</td>
+
+</tr>
+
+<tr>
+
+<td>Inventario físico</td>
+
+<td>✔ Conforme</td>
+
+<td>Coincide con registros</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<section class="formulario">
+
+<h2>Registrar Observación</h2>
+
+<form>
+
+<input type="text" placeholder="Auditor">
+
+<input type="date">
+
+<input type="text" placeholder="Área Auditada">
+
+<select>
+
+<option>Conforme</option>
+
+<option>Observación</option>
+
+<option>No Conforme</option>
+
+</select>
+
+<textarea placeholder="Descripción de la observación"></textarea>
+
+<button>
+
+Guardar Observación
+
+</button>
+
+</form>
+
+</section>
+
+<section class="tabla">
+
+<div class="titulo">
+
+<h2>Acciones Correctivas</h2>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Acción</th>
+
+<th>Responsable</th>
+
+<th>Fecha</th>
+
+<th>Estado</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>Actualizar plan de compras</td>
+
+<td>Compras</td>
+
+<td>25/06/2026</td>
+
+<td>Pendiente</td>
+
+</tr>
+
+<tr>
+
+<td>Reetiquetar productos</td>
+
+<td>Almacén</td>
+
+<td>20/06/2026</td>
+
+<td>En proceso</td>
+
+</tr>
+
+<tr>
+
+<td>Actualizar stock mínimo</td>
+
+<td>Inventarios</td>
+
+<td>18/06/2026</td>
+
+<td>Finalizado</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+</main>
+<script src="script.js"></script>
+</body>
+
+</html>

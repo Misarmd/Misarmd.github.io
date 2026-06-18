@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistema de Control de Inventarios</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <h2>
+            <i class="fa-solid fa-boxes-stacked"></i>
+            Inventario
+        </h2>
+
+<ul>
+
+    <li>
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            Dashboard
+        </a>
+    </li>
+
+    <li>
+        <a href="inventario.html">
+            <i class="fa-solid fa-box"></i>
+            Inventario
+        </a>
+    </li>
+
+    <li>
+        <a href="entradas.html">
+            <i class="fa-solid fa-arrow-down"></i>
+            Entradas
+        </a>
+    </li>
+
+    <li>
+        <a href="salidas.html">
+            <i class="fa-solid fa-arrow-up"></i>
+            Salidas
+        </a>
+    </li>
+
+    <li>
+        <a href="reportes.html">
+            <i class="fa-solid fa-chart-column"></i>
+            Reportes
+        </a>
+    </li>
+
+    <li>
+        <a href="auditoria.html">
+            <i class="fa-solid fa-clipboard-check"></i>
+            Auditoría
+        </a>
+    </li>
+
+    <li>
+        <a href="configuracion.html">
+            <i class="fa-solid fa-gear"></i>
+            Configuración
+        </a>
+    </li>
+
+</ul>
+
+    </aside>
+
+    <!-- CONTENIDO -->
+
+    <main class="contenido">
+
+        <!-- BARRA SUPERIOR -->
+
+        <header class="topbar">
+
+            <h1>Sistema de Control de Inventarios</h1>
+
+            <div class="usuario">
+
+                <i class="fa-solid fa-user"></i>
+
+                Administrador
+
+            </div>
+
+        </header>
+
+        <!-- TARJETAS -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <i class="fa-solid fa-boxes-stacked"></i>
+
+                <h3>Total Productos</h3>
+
+                <h2>245</h2>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+                <h3>Stock Bajo</h3>
+
+                <h2>12</h2>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-layer-group"></i>
+
+                <h3>Zona A</h3>
+
+                <h2>58</h2>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                <h3>Movimientos</h3>
+
+                <h2>96</h2>
+
+            </div>
+
+        </section>
+
+        <!-- BUSCADOR -->
+
+        <section class="busqueda">
+
+            <input type="text" placeholder="Buscar producto...">
+
+            <button>
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                Buscar
+
+            </button>
+
+        </section>
+
+        <!-- TABLA -->
+
+        <section class="tabla">
+
+            <div class="titulo">
+
+                <h2>Inventario General</h2>
+
+                <button>
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Agregar Producto
+
+                </button>
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Código</th>
+
+                        <th>Producto</th>
+
+                        <th>Categoría</th>
+
+                        <th>Zona</th>
+
+                        <th>Stock</th>
+
+                        <th>Precio</th>
+
+                        <th>Estado</th>
+
+                        <th>Acción</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>A001</td>
+
+                        <td>Motor Eléctrico</td>
+
+                        <td>Motor</td>
+
+                        <td>A</td>
+
+                        <td>20</td>
+
+                        <td>$15,000</td>
+
+                        <td>Disponible</td>
+
+                        <td>
+
+                            <button>Editar</button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>B015</td>
+
+                        <td>Filtro de Aire</td>
+
+                        <td>Filtros</td>
+
+                        <td>B</td>
+
+                        <td>35</td>
+
+                        <td>$450</td>
+
+                        <td>Disponible</td>
+
+                        <td>
+
+                            <button>Editar</button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>C018</td>
+
+                        <td>Batería 12V</td>
+
+                        <td>Eléctrico</td>
+
+                        <td>C</td>
+
+                        <td>8</td>
+
+                        <td>$2,300</td>
+
+                        <td>Stock Bajo</td>
+
+                        <td>
+
+                            <button>Editar</button>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- FORMULARIO -->
+
+        <section class="formulario">
+
+            <h2>Registrar Producto</h2>
+
+            <form>
+
+                <input type="text" placeholder="Código">
+
+                <input type="text" placeholder="Nombre del Producto">
+
+                <input type="text" placeholder="Categoría">
+
+                <input type="number" placeholder="Cantidad">
+
+                <input type="number" placeholder="Stock Mínimo">
+
+                <input type="number" placeholder="Precio">
+
+                <select>
+
+                    <option>Zona A</option>
+
+                    <option>Zona B</option>
+
+                    <option>Zona C</option>
+
+                </select>
+
+                <button type="submit">
+
+                    Guardar Producto
+
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- AUDITORÍA -->
+
+        <section class="auditoria">
+
+            <h2>Estado de la Auditoría</h2>
+
+            <ul>
+
+                <li>✔ Inventario actualizado</li>
+
+                <li>✔ Clasificación ABC correcta</li>
+
+                <li>✔ Método PEPS aplicado</li>
+
+                <li>✔ Etiquetado correcto</li>
+
+                <li>⚠ 3 productos con stock bajo</li>
+
+            </ul>
+
+        </section>
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <p>
+
+                Sistema de Control de Inventarios | Ingeniería en Comunicaciones y Electrónica
+
+            </p>
+
+        </footer>
+
+    </main>
+<script src="script.js"></script>
+</body>
+
+</html>

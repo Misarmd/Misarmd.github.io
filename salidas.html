@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Salidas de Inventario</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<aside class="sidebar">
+
+<h2><i class="fa-solid fa-boxes-stacked"></i> Inventario</h2>
+
+<ul>
+
+<li><a href="index.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+
+<li><a href="inventario.html"><i class="fa-solid fa-box"></i> Inventario</a></li>
+
+<li><a href="entradas.html"><i class="fa-solid fa-arrow-down"></i> Entradas</a></li>
+
+<li><a href="salidas.html"><i class="fa-solid fa-arrow-up"></i> Salidas</a></li>
+
+<li><a href="reportes.html"><i class="fa-solid fa-chart-column"></i> Reportes</a></li>
+
+<li><a href="auditoria.html"><i class="fa-solid fa-clipboard-check"></i> Auditoría</a></li>
+
+</ul>
+
+</aside>
+
+<main class="contenido">
+
+<header class="topbar">
+
+<h1>Registro de Salidas</h1>
+
+<div class="usuario">
+
+<i class="fa-solid fa-user"></i>
+
+Administrador
+
+</div>
+
+</header>
+
+<section class="formulario">
+
+<h2>Nueva Salida</h2>
+
+<form>
+
+<input type="text" placeholder="Código del Producto">
+
+<input type="text" placeholder="Nombre del Producto">
+
+<input type="number" placeholder="Cantidad">
+
+<input type="date">
+
+<input type="text" placeholder="Cliente">
+
+<input type="text" placeholder="Responsable">
+
+<button type="submit">
+
+Registrar Salida
+
+</button>
+
+</form>
+
+</section>
+
+<section class="tabla">
+
+<div class="titulo">
+
+<h2>Historial de Salidas</h2>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Fecha</th>
+
+<th>Código</th>
+
+<th>Producto</th>
+
+<th>Cantidad</th>
+
+<th>Cliente</th>
+
+<th>Responsable</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>18/06/2026</td>
+
+<td>P001</td>
+
+<td>Motor Eléctrico</td>
+
+<td>5</td>
+
+<td>Taller López</td>
+
+<td>César Díaz</td>
+
+</tr>
+
+<tr>
+
+<td>17/06/2026</td>
+
+<td>P002</td>
+
+<td>Filtro de Aire</td>
+
+<td>8</td>
+
+<td>Refaccionaria Norte</td>
+
+<td>Juan Pérez</td>
+
+</tr>
+
+<tr>
+
+<td>16/06/2026</td>
+
+<td>P003</td>
+
+<td>Batería 12V</td>
+
+<td>3</td>
+
+<td>Auto Servicio García</td>
+
+<td>Ana Ruiz</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+</main>
+<script src="script.js"></script>
+</body>
+
+</html>
